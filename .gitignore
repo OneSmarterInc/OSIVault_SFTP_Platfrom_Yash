@@ -1,0 +1,44 @@
+# ==============================================================================
+# OneSmarter SFTP Platform & Desktop Client — .gitignore
+# ==============================================================================
+
+# Python / Virtualenvs / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.venv_*/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django Databases, Logs & Environment Secrets
+*.db
+*.sqlite3
+*.log
+.env
+.env.*
+
+# Node / React Vite Build Outputs
+node_modules/
+onesmarter_sftp_platform/frontend/node_modules/
+onesmarter_sftp_platform/frontend/dist/
+onesmarter_sftp_platform/backend/staticfiles/
+npm-debug.log*
+yarn-error.log*
+
+# Desktop Client Temporary Build Files & Partial Downloads
+build/
+_build_tmp/
+sftp_client/_build_tmp/
+*.spec
+*.osipart
+
+# OS / IDE Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
