@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "company": "OneSmarter",
+  "website": "https://www.onesmarter.com/",
+  "platforms": {
+    "windows": {
+      "os_label": "Windows 10 / 11 (64-bit)",
+      "filename": "OneSmarter-SFTP-Client.exe",
+      "package_type": "Standalone Native Executable (.exe)",
+      "size_bytes": 36730899,
+      "sha256": "916a3f30fe6427289e523639bba90f60d0ed94e0b4ed920be06e50a942b88b6b",
+      "launch_hint": "Double-click OneSmarter-SFTP-Client.exe to launch immediately."
+    },
+    "macos": {
+      "os_label": "macOS (Apple Silicon & Intel)",
+      "filename": "OneSmarter-SFTP-Client-macOS.tar.gz",
+      "package_type": "macOS App Bundle Source + Build Script (.tar.gz)",
+      "size_bytes": 87663,
+      "sha256": "7c570b1cea7a57e7ab107c1b34f5a309fab54c67c6dd007d27e697e5c271f4b7",
+      "launch_hint": "Extract tarball and run ./sftp_client/packaging/build_macos.sh (or python3 -m sftp_client)."
+    },
+    "linux": {
+      "os_label": "Linux (Ubuntu / Debian / RHEL)",
+      "filename": "OneSmarter-SFTP-Client-Linux.tar.gz",
+      "package_type": "Linux Tarball + Binary Build Script (.tar.gz)",
+      "size_bytes": 87663,
+      "sha256": "d7e4ab35fb06ab850eec4d8abf426d2fef80afdf3e12ce692df4383bfdc5053d",
+      "launch_hint": "Extract tarball and run ./sftp_client/packaging/build_linux.sh (or python3 -m sftp_client)."
+    }
+  }
+}
